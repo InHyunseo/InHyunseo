@@ -1,5 +1,11 @@
 
 ---
+## Ongoing Projects
+### 🚗 Autonomous Systems & Robotics
+| Period | Project | Description & Tech |
+| :--- | :--- | :--- |
+| 2026 <br> 하반기 | ROS-SANTOS: GTA 5 자율주행 테스트베드 <br> _(C++, ROS2)_ | • 노트북에서 무거운 CARLA 대신 GTA 5로 자율주행 모델을 주행·평가하는 오픈월드 시뮬레이터 <br> • GTA 5 ↔ ROS2 연결, A-SPICE V-cycle 기반 1인 개발 |
+
 ## Previous Projects
 ### 🚗 Autonomous Systems & Robotics
 | Period | Project | Description & Tech |
