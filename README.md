@@ -4,7 +4,7 @@
 ### 🚗 Autonomous Systems & Robotics
 | Period | Project | Description & Tech |
 | :--- | :--- | :--- |
-| 2026 <br> 하반기 | AILAB Undergrad Internship <br> _(C++, ROS2)_ | • 자동차SW 표준 개발 프로세스 <br> • A-SPICE, SW verification, Requirement design <br> • Autonomous drive SW development   |
+| 2026 <br> 하반기 | AILAB Undergrad Internship <br> _(C++14, ROS2, gtest, launch_testing, A-SPICE)_ | • 20 m ROI Online Racing: 전방 20 m 차선 점만으로 3개 트랙 최소 랩타임 자율주행 (2인 팀) <br> • Planning 담당: 곡률 기반 3차선 inside-line 경로, 시야 한계 속도 계획 <br> • A-SPICE SWE.1–6 V-process 문서·추적성·검증 도구 구축, 10 m/s 차선 유지 기준 대비 주행 시간 51–55 % 단축 |
 
 ### 💻 Programming & Community
 | Period | Project | Description & Tech |
